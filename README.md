@@ -39,4 +39,4 @@ A decentralized Supply Chain Management (SCM) platform built as a final-year gra
 
 ## Access URLs
 
-- **Web Application**: `http://localhost:3000`
+-- **Web Application**: `http://localhost:3000`
