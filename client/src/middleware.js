@@ -9,7 +9,7 @@ export async function middleware(req) {
     return NextResponse.next();
   }
 
-  // pour récupérer le rôle de l'utilisateur depuis les cookies
+  // Récupérer le rôle de l'utilisateur depuis les cookies
   const userRole = req.cookies.get('userRole')?.value;
 
   if (!userRole) {
